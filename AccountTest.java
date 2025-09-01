@@ -39,8 +39,23 @@ public class AccountTest {
     }
         
     public static void main(String[] args) {
-        SavingsAccount sa0001 = new SavingsAccount();
-        sa0001.balance = 1000;
-        sa0001.balance += sa0001.calcInterest();
+        SavingsAccount account1 = new SavingsAccount();
+        account1.name = "Atha";
+        account1.balance = 1000;
+        account1.interestRate += account1.calcInterest();
+
+        SavingsAccount account2 = new SavingsAccount();
+        account2.name = "Mapeng";
+        account2.balance = 90100;
+        account2.interestRate += account2.calcInterest();
+
+        SavingsAccount account3 = new SavingsAccount();
+        account3.name = "Hutaoo";
+        account3.balance = 10000000;
+        account3.interestRate += account3.calcInterest();
+
+        account1.displayCustomer();
+        account2.displayCustomer();
+        account3.displayCustomer();
     }
 }
